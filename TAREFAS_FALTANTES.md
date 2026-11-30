@@ -66,8 +66,8 @@
 
 ## 👤 Membro 6 — Gabriel Antônio Galdino dos Santos (Coleção `tickets_atividades`)
 
-- [ ] **Implementar `src/model/ticket_atividade.py`**:
+- [x] **Implementar `src/model/ticket_atividade.py`**:
   - Classe `TicketAtividade` com atributos (`id_ticket`, `titulo`, `horas_solicitadas`, `horas_validadas`, `status`, `observacao_admin`, `aluno: Aluno`, `categoria: CategoriaAtividade`, `admin_avaliador: Administrador`), getters, setters e `to_string()`.
-- [ ] **Implementar `src/controller/controller_ticket_atividade.py`**:
+- [x] **Implementar `src/controller/controller_ticket_atividade.py`**:
   - Métodos `inserir_ticket()`, `atualizar_ticket()`, `excluir_ticket()`, `listar_tickets()` e `verifica_existencia()` validando aluno, categoria, administrador e limite máximo de horas da categoria.
-- [ ] **Registrar prompts em `PROMPTS/PROMPTS_GABRIEL.md`**.
+- [x] **Registrar prompts em `PROMPTS/PROMPTS_GABRIEL.md`**.
