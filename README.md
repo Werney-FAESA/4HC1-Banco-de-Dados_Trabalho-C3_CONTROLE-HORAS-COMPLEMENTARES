@@ -32,6 +32,13 @@ Sistema de gerenciamento e validação de **Horas Complementares Acadêmicas** v
 4. **`administradores`**: Coordenadores e avaliadores responsáveis por validar os certificados (`id_admin`, `nome_admin`, `email`, `cargo`).
 5. **`tickets_atividades`**: Solicitações (tickets) de horas complementares enviadas pelos alunos e avaliadas pelos administradores (`id_ticket`, `matricula_aluno`, `id_categoria`, `id_admin_avaliador`, `titulo`, `horas_solicitadas`, `horas_validadas`, `status`, `observacao_admin`).
 
+### Diagrama Lógico Relacional e Diagrama ER
+
+- **Diagrama Lógico Relacional:** [`diagramas/diagrama_logico.png`](diagramas/diagrama_logico.png) ([código Mermaid](diagramas/diagrama_logico.mmd))
+- **Diagrama Entidade-Relacionamento (ER):** [`diagramas/diagrama_ER.png`](diagramas/diagrama_ER.png) ([código Mermaid](diagramas/diagrama_ER.mmd))
+
+![Diagrama Lógico Relacional](diagramas/diagrama_logico.png)
+
 ---
 
 ## 🚀 Passo a Passo para Executar o Projeto (Linux / VM LabDatabase)
@@ -101,6 +108,14 @@ python3 src/principal.py
 **No Windows:**
 ```powershell
 python src/principal.py
+```
+
+---
+
+### 5. Executar a Suíte de Testes Unitários e de Integração (Opcional)
+
+```bash
+python3 -m unittest discover -s tests -v
 ```
 
 ---

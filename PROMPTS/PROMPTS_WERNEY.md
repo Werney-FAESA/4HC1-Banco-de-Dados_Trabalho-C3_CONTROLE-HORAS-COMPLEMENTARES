@@ -25,3 +25,14 @@ Este arquivo registra o uso de IA como apoio ao desenvolvimento, conforme a Obse
 - **Prompt utilizado:**
   > "vamos fazer a opção A recomendada. com a quantidade de coleçoes que melhor fica dividido para os 6 membros"
 - **O que o grupo fez com a resposta:** Estruturou o projeto base (`src/`, `diagramas/`, `docker-compose.yml`, `TAREFAS.md`, `LISTA_MEMBROS_E_TAREFAS.md`, `TAREFAS_FALTANTES.md` e `PASSO_1.md`) dividindo as 5 coleções (`cursos`, `alunos`, `categorias_atividade`, `administradores`, `tickets_atividades`) e os módulos de integração entre os 6 membros para que cada integrante desenvolva e faça seus próprios commits em sua branch.
+
+---
+
+## Prompt #3
+
+- **Data:** 29/11/2026
+- **Fonte:** Google Antigravity (Gemini)
+- **Prompt utilizado:**
+  > "Ola, os outros integrantes atualizaram o programa, verifique o que foi feito e o que falta para eu completar."
+  > "Gerei os PDFs. faça o redstante para eu gravar o video demonstrativo"
+- **O que o grupo fez com a resposta:** Verificou a entrega de todos os 5 integrantes na branch `main`, adicionou as imagens exportadas dos diagramas (`diagramas/diagrama_logico.png` e `diagramas/diagrama_ER.png`), refinou a opção `0 - Voltar ao menu principal` nos submenus de entidades em `src/principal.py` e `src/utils/config.py`, adicionou os testes de integração em `tests/test_integracao_menus.py` (validando 34 testes), e atualizou o `README.md` e `TAREFAS_FALTANTES.md` para a gravação do vídeo demonstrativo.

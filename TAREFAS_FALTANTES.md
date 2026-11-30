@@ -57,8 +57,8 @@
 - [x] **Criar `src/utils/config.py`, `src/utils/splash_screen.py` e `src/principal.py`**.
 - [x] **Configurar `docker-compose.yml` para o MongoDB e `requirements.txt`**.
 - [x] **Criar os diagramas Mermaid em `diagramas/diagrama_logico.mmd` e `diagramas/diagrama_ER.mmd`**.
-- [ ] **Exportar imagem `.png` / `.pdf` do diagrama lógico em `diagramas/`**.
-- [ ] **Validar integração final de todos os controllers e relatórios no `README.md`**.
+- [x] **Exportar imagem `.png` / `.pdf` do diagrama lógico em `diagramas/`** (`diagrama_logico.png` e `diagrama_ER.png`).
+- [x] **Validar integração final de todos os controllers e relatórios no `README.md`**.
 - [ ] **Gravar o Vídeo Demonstrativo no YouTube e colocar o link no `README.md`**.
 - [ ] **Adicionar `howardroatti` como colaborador no repositório GitHub e postar o link no AVA até 04/12/2026**.
 

@@ -24,6 +24,7 @@ MENU_ENTIDADES = """Entidades (Coleções)
 3 - Categorias de Atividade
 4 - Administradores
 5 - Tickets de Atividades Complementares
+0 - Voltar ao menu principal
 """
 
 

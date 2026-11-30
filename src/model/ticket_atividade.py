@@ -26,7 +26,8 @@ if TYPE_CHECKING:
 
 
 class TicketAtividade:
-    # TODO (Membro 6 - Gabriel): Revisar/completar construtor, getters, setters e to_string()
+    """Representa um documento da coleção ``tickets_atividades`` com suas associações."""
+
     def __init__(
         self,
         id_ticket: int | None = None,

@@ -33,6 +33,8 @@ def reports(opcao_relatorio: int = 0):
         relatorio.get_relatorio_categorias()
     elif opcao_relatorio == 8:
         relatorio.get_relatorio_administradores()
+    else:
+        print("Opção inválida.")
 
 
 def inserir(opcao_inserir: int = 0):
@@ -46,6 +48,8 @@ def inserir(opcao_inserir: int = 0):
         ctrl_administrador.inserir_administrador()
     elif opcao_inserir == 5:
         ctrl_ticket.inserir_ticket()
+    else:
+        print("Opção inválida.")
 
 
 def atualizar(opcao_atualizar: int = 0):
@@ -59,6 +63,8 @@ def atualizar(opcao_atualizar: int = 0):
         ctrl_administrador.atualizar_administrador()
     elif opcao_atualizar == 5:
         ctrl_ticket.atualizar_ticket()
+    else:
+        print("Opção inválida.")
 
 
 def remover(opcao_excluir: int = 0):
@@ -72,6 +78,8 @@ def remover(opcao_excluir: int = 0):
         ctrl_administrador.excluir_administrador()
     elif opcao_excluir == 5:
         ctrl_ticket.excluir_ticket()
+    else:
+        print("Opção inválida.")
 
 
 def _continuar(acao: str) -> bool:
@@ -109,12 +117,15 @@ def run():
             while True:
                 print(config.MENU_ENTIDADES)
                 try:
-                    opcao_inserir = int(input("Escolha uma opção [1-5]: ").strip())
+                    opcao_inserir = int(input("Escolha uma opção [0-5]: ").strip())
                 except ValueError:
                     print("Opção inválida.")
                     config.clear_console(1)
                     break
                 config.clear_console(1)
+
+                if opcao_inserir == 0:
+                    break
 
                 inserir(opcao_inserir=opcao_inserir)
                 config.clear_console(1)
@@ -123,18 +134,21 @@ def run():
                     break
 
             print(tela_inicial.get_updated_screen())
-            config.clear_console(1)
+            config.clear_console()
 
         elif opcao == "3":  # Atualizar Documentos
             while True:
                 print(config.MENU_ENTIDADES)
                 try:
-                    opcao_atualizar = int(input("Escolha uma opção [1-5]: ").strip())
+                    opcao_atualizar = int(input("Escolha uma opção [0-5]: ").strip())
                 except ValueError:
                     print("Opção inválida.")
                     config.clear_console(1)
                     break
                 config.clear_console(1)
+
+                if opcao_atualizar == 0:
+                    break
 
                 atualizar(opcao_atualizar=opcao_atualizar)
                 config.clear_console(1)
@@ -143,18 +157,21 @@ def run():
                     break
 
             print(tela_inicial.get_updated_screen())
-            config.clear_console(1)
+            config.clear_console()
 
         elif opcao == "4":  # Remover Documentos
             while True:
                 print(config.MENU_ENTIDADES)
                 try:
-                    opcao_excluir = int(input("Escolha uma opção [1-5]: ").strip())
+                    opcao_excluir = int(input("Escolha uma opção [0-5]: ").strip())
                 except ValueError:
                     print("Opção inválida.")
                     config.clear_console(1)
                     break
                 config.clear_console(1)
+
+                if opcao_excluir == 0:
+                    break
 
                 remover(opcao_excluir=opcao_excluir)
                 config.clear_console(1)
@@ -163,7 +180,7 @@ def run():
                     break
 
             print(tela_inicial.get_updated_screen())
-            config.clear_console(1)
+            config.clear_console()
 
         elif opcao == "5":  # Sair
             print(tela_inicial.get_updated_screen())
