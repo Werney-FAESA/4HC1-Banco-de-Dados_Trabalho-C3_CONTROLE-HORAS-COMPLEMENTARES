@@ -59,7 +59,7 @@
 - [x] **Criar os diagramas Mermaid em `diagramas/diagrama_logico.mmd` e `diagramas/diagrama_ER.mmd`**.
 - [x] **Exportar imagem `.png` / `.pdf` do diagrama lógico em `diagramas/`** (`diagrama_logico.png` e `diagrama_ER.png`).
 - [x] **Validar integração final de todos os controllers e relatórios no `README.md`**.
-- [ ] **Gravar o Vídeo Demonstrativo no YouTube e colocar o link no `README.md`**.
+- [x] **Gravar o Vídeo Demonstrativo no YouTube e colocar o link no `README.md`** ([https://youtu.be/-R6ewEoRha0](https://youtu.be/-R6ewEoRha0)).
 - [ ] **Adicionar `howardroatti` como colaborador no repositório GitHub e postar o link no AVA até 04/12/2026**.
 
 ---

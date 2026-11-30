@@ -6,7 +6,7 @@ Sistema de gerenciamento e validação de **Horas Complementares Acadêmicas** v
 
 ## 🎥 Vídeo de Demonstração (YouTube)
 
-- **Link do vídeo:** *(Inserir link do YouTube aqui antes da entrega final)*
+- **Link do vídeo:** *[https://youtu.be/-R6ewEoRha0](https://youtu.be/-R6ewEoRha0)*
 
 ---
 
